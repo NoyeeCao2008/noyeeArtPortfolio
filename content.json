@@ -1,0 +1,344 @@
+{
+ "site": {
+  "name": "Nuoyi Cao",
+  "tagline": "3D Art",
+  "intro": "What I’ve done in Blender with 3290 hours and counting,",
+  "years": "2020–2026"
+ },
+ "hero": {
+  "title": "Uplift",
+  "note": "Scene shot and storytelling, stylized photorealistic sci-fi.",
+  "x": 60,
+  "y": 25,
+  "media": {
+   "kind": "image",
+   "src": "uplift.webp",
+   "w": 1910,
+   "h": 1066,
+   "alt": "A huge red-lit cube hauled out of a river valley on beams of light, trailing rocks and a torn power pylon",
+   "label": "",
+   "mid": "uplift-m.webp",
+   "midw": 1200
+  }
+ },
+ "pieces": [
+  {
+   "id": "broom",
+   "short": "Witch’s Broom",
+   "title": "Witch’s Broom",
+   "lines": [
+    "Product shot, designing",
+    "Dieselpunk and sci-fi mix"
+   ],
+   "section": "stills",
+   "layout": "gallery",
+   "bg": "#000000",
+   "text": "light",
+   "link": "",
+   "hidden": false,
+   "media": [
+    {
+     "kind": "image",
+     "src": "broom-side.webp",
+     "thumb": "broom-side-t.webp",
+     "w": 1920,
+     "h": 1080,
+     "alt": "The broom in profile: seat, red fuel cans, long dark barrel",
+     "label": "Side",
+     "mid": "broom-side-m.webp",
+     "midw": 1200
+    },
+    {
+     "kind": "image",
+     "src": "broom-cockpit.webp",
+     "thumb": "broom-cockpit-t.webp",
+     "w": 1920,
+     "h": 1080,
+     "alt": "Rider’s view of the iridescent windscreen, green display and carbon-fibre grips",
+     "label": "Cockpit",
+     "mid": "broom-cockpit-m.webp",
+     "midw": 1200
+    },
+    {
+     "kind": "image",
+     "src": "broom-rear.webp",
+     "thumb": "broom-rear-t.webp",
+     "w": 1920,
+     "h": 1080,
+     "alt": "Rear view showing the thruster, red cans and raised fins",
+     "label": "Rear",
+     "mid": "broom-rear-m.webp",
+     "midw": 1200
+    },
+    {
+     "kind": "image",
+     "src": "broom-display.webp",
+     "thumb": "broom-display-t.webp",
+     "w": 687,
+     "h": 490,
+     "alt": "Close-up of the blue dot-matrix display with velocity, mana and altitude",
+     "label": "Display"
+    },
+    {
+     "kind": "image",
+     "src": "broom-lamp.webp",
+     "thumb": "broom-lamp-t.webp",
+     "w": 1920,
+     "h": 1080,
+     "alt": "Close-up of the warm headlamp against carbon fibre",
+     "label": "Headlamp",
+     "mid": "broom-lamp-m.webp",
+     "midw": 1200
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "id": "lear",
+   "short": "King Lear",
+   "title": "Blindness, Madness, Death",
+   "lines": [
+    "Artwork inspired by the play “King Lear”, written by Shakespeare"
+   ],
+   "section": "stills",
+   "layout": "side",
+   "bg": "#1c0203",
+   "text": "light",
+   "link": "",
+   "hidden": false,
+   "media": [
+    {
+     "kind": "image",
+     "src": "lear.webp",
+     "thumb": "lear-t.webp",
+     "w": 1513,
+     "h": 844,
+     "alt": "A bald figure seen from behind, lit deep red, facing a shattered mirror beside a skull; the image is dithered",
+     "label": "",
+     "mid": "lear-m.webp",
+     "midw": 1100
+    }
+   ]
+  },
+  {
+   "id": "alpine",
+   "short": "Alpine",
+   "title": "Alpine",
+   "lines": [
+    "Scene shot, kitbashing",
+    "Photorealistic"
+   ],
+   "section": "stills",
+   "layout": "overlay",
+   "bg": "#d7c4bd",
+   "text": "dark",
+   "link": "",
+   "hidden": false,
+   "media": [
+    {
+     "kind": "image",
+     "src": "alpine.webp",
+     "thumb": "alpine-t.webp",
+     "w": 1890,
+     "h": 850,
+     "alt": "Snowfields below a ridge of orange sunlit peaks under soft cloud",
+     "label": "",
+     "mid": "alpine-m.webp",
+     "midw": 1100
+    }
+   ]
+  },
+  {
+   "id": "mechanoid",
+   "short": "Mechanoid",
+   "title": "Mechanoid",
+   "lines": [
+    "Non-photorealistic, stylized",
+    "Industrial sci-fi"
+   ],
+   "section": "stills",
+   "layout": "overlay",
+   "bg": "#222222",
+   "text": "light",
+   "link": "",
+   "hidden": false,
+   "media": [
+    {
+     "kind": "image",
+     "src": "mechanoid.webp",
+     "thumb": "mechanoid-t.webp",
+     "w": 2084,
+     "h": 876,
+     "alt": "A grey ink-outlined robot with a cannon for an arm and a single glowing red eye",
+     "label": "",
+     "mid": "mechanoid-m.webp",
+     "midw": 1100
+    }
+   ]
+  },
+  {
+   "id": "character",
+   "short": "Character",
+   "title": "Stylized Character",
+   "lines": [
+    "Humanoid full workflow, NPR",
+    "Retrofuturistic"
+   ],
+   "section": "stills",
+   "layout": "side",
+   "bg": "#ee6a1f",
+   "text": "dark",
+   "link": "",
+   "hidden": false,
+   "media": [
+    {
+     "kind": "image",
+     "src": "character.webp",
+     "thumb": "character-t.webp",
+     "w": 619,
+     "h": 948,
+     "alt": "A beige robot with a smiling orange computer monitor for a head and cable pigtails, flashing a peace sign",
+     "label": "",
+     "pos": "50% 22%"
+    }
+   ]
+  },
+  {
+   "id": "rapier",
+   "short": "Rapier",
+   "title": "Rapier",
+   "lines": [
+    "Non-photorealistic, stylized",
+    "Fantasy"
+   ],
+   "section": "stills",
+   "layout": "overlay",
+   "bg": "#131413",
+   "text": "light",
+   "link": "",
+   "hidden": false,
+   "media": [
+    {
+     "kind": "image",
+     "src": "rapier.webp",
+     "thumb": "rapier-t.webp",
+     "w": 3456,
+     "h": 1944,
+     "alt": "A silver rapier lying horizontally, its looping gold guard throwing off small rainbow flares",
+     "label": "",
+     "mid": "rapier-m.webp",
+     "midw": 1200,
+     "crop": "2/1"
+    }
+   ]
+  },
+  {
+   "id": "crystal",
+   "short": "Crystal",
+   "title": "Crystal",
+   "lines": [
+    "Effect simulation",
+    "Photorealistic"
+   ],
+   "section": "animation",
+   "layout": "overlay",
+   "bg": "#000000",
+   "text": "light",
+   "link": "",
+   "hidden": false,
+   "media": [
+    {
+     "kind": "video",
+     "src": "crystal.mp4",
+     "poster": "crystal.webp",
+     "thumb": "crystal-t.webp",
+     "w": 1920,
+     "h": 1080,
+     "alt": "A lump of rock bursts into gold-flecked crystal spikes",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "spaceship",
+   "short": "Spaceship",
+   "title": "Spaceship",
+   "lines": [
+    "Scene and action shot",
+    "Photorealistic sci-fi"
+   ],
+   "section": "animation",
+   "layout": "below",
+   "bg": "#000000",
+   "text": "light",
+   "link": "https://www.youtube.com/watch?v=rQtvt9GlbP8",
+   "hidden": false,
+   "media": [
+    {
+     "kind": "video",
+     "src": "spaceship.mp4",
+     "poster": "spaceship.webp",
+     "thumb": "spaceship-t.webp",
+     "w": 1920,
+     "h": 1030,
+     "alt": "A spaceship powers up inside rings of light, then streaks through space",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "city",
+   "short": "City Scene",
+   "title": "City Scene",
+   "lines": [
+    "Scene shot, non-photorealistic",
+    "Inspired by the animation False Memory"
+   ],
+   "section": "animation",
+   "layout": "below",
+   "bg": "#3a0d12",
+   "text": "light",
+   "link": "https://youtu.be/9TrWkyap1aE",
+   "hidden": false,
+   "media": [
+    {
+     "kind": "video",
+     "src": "city.mp4",
+     "poster": "city.webp",
+     "thumb": "city-t.webp",
+     "w": 3440,
+     "h": 1440,
+     "alt": "Dark broken towers against a low sun on a dithered orange plain, with the words False Memory",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "broom2",
+   "short": "Broom ver. 2",
+   "title": "Witch’s Broom (ver. 2)",
+   "lines": [
+    "Product shot",
+    "Photorealistic, cinematic"
+   ],
+   "section": "animation",
+   "layout": "inset",
+   "bg": "#020604",
+   "text": "light",
+   "link": "",
+   "hidden": false,
+   "media": [
+    {
+     "kind": "video",
+     "src": "broom2.mp4",
+     "poster": "broom2.webp",
+     "thumb": "broom2-t.webp",
+     "w": 1920,
+     "h": 900,
+     "alt": "A redesigned broom with purple light rings and a hanging cable, crossed by green beams",
+     "label": ""
+    }
+   ]
+  }
+ ]
+}

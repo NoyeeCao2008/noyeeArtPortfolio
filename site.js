@@ -9,7 +9,7 @@ const hex=c=>/^#[0-9a-f]{6}$/i.test(c)?c:'#000000';
 const safeLink=l=>/^https:\/\/\S+$/i.test(l||'')?l:'';
 
 const pic=(m,title,big)=>{
-  if(m.kind==='video')return `<div class="vid"><video src="${esc(url(m.src))}" poster="${esc(url(m.poster))}" width="${num(m.w,16)}" height="${num(m.h,9)}" muted loop playsinline preload="none" aria-label="${esc(m.alt)}"></video><button class="pp">Play</button></div>`;
+  if(m.kind==='video')return `<div class="vid"><video src="${esc(url(m.src))}" data-poster="${esc(url(m.poster))}" width="${num(m.w,16)}" height="${num(m.h,9)}" muted loop playsinline preload="none" aria-label="${esc(m.alt)}"></video><button class="pp">Play</button></div>`;
   const set=m.mid&&big?` srcset="${esc(url(m.mid))} ${num(m.midw,1200)}w, ${esc(url(m.src))} ${num(m.w,1920)}w" sizes="100vw"`:'';
   const crop=/^\d+\/\d+$/.test(m.crop||'')?` style="aspect-ratio:${m.crop};object-fit:cover"`:'';
   return `<button class="z" data-z="${esc(url(m.src))}" data-t="${esc(title)}"><img loading="lazy" src="${esc(url(m.src))}"${set} width="${num(m.w,16)}" height="${num(m.h,9)}"${crop} alt="${esc(m.alt)}"></button>`;
@@ -36,7 +36,7 @@ function piece(p){
     v.addEventListener('pause',()=>{if(v._on&&!document.hidden)v._held=true;set()});
     v.addEventListener('play',()=>{v._held=false;set()});
     v.onclick=flip;b.onclick=flip;set();
-    if(!calm)vio.observe(v);
+    pio.observe(v);if(!calm)vio.observe(v);
   });
   return el;
 }
@@ -44,6 +44,10 @@ function piece(p){
 const vio=new IntersectionObserver(es=>es.forEach(({target:v,isIntersecting:on})=>{
   v._on=on;if(on&&!v._held)v.play().catch(()=>{});else if(!on)v.pause();
 }),{threshold:.35});
+// Preview frames load only when a video is within a screen or two of the viewport.
+const pio=new IntersectionObserver(es=>es.forEach(({target:v,isIntersecting:on})=>{
+  if(on&&v.dataset.poster){v.poster=v.dataset.poster;pio.unobserve(v)}
+}),{rootMargin:'1800px 0px'});
 
 const names={stills:'Stills',animation:'Animation'},kinds=shown=>Object.keys(names).filter(k=>shown.some(p=>p.section===k));
 const cover=p=>{const x=p.media?.[p.cover]||p.media?.[0];return x?`<img src="${esc(url(x.thumb||x.poster||x.src))}" alt="" loading="lazy"${/^\d+% \d+%$/.test(x.pos||'')?` style="object-position:${x.pos}"`:''}>`:'<i></i>'};
